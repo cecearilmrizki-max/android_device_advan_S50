@@ -9,7 +9,7 @@ PRODUCT_PACKAGES += \
     android.hardware.boot@1.2-service \
     fastbootd
 
-# Dynamic Partitions & Virtual A/B Tools (Advan X1 parity)
+# Dynamic Partitions, Virtual A/B, Crypto & Logging Tools (Advan X1 Full Parity)
 PRODUCT_PACKAGES += \
     lpadd \
     lpdump \
@@ -19,10 +19,7 @@ PRODUCT_PACKAGES += \
     lptools \
     lpunpack \
     snapuserd \
-    avbctl
-
-# Decryption, Logging & Filesystem Tools (Advan X1 parity)
-PRODUCT_PACKAGES += \
+    avbctl \
     keystore2 \
     fscryptpolicyget \
     logd \
@@ -31,8 +28,8 @@ PRODUCT_PACKAGES += \
     fsck.ntfs \
     mkfs.ntfs \
     mount.ntfs \
-    lzma \
-    xz
+    xz \
+    lzma
 
 # Platform First Stage Ramdisk (0-ko for 64MB vendor_boot compatibility)
 PRODUCT_COPY_FILES += \

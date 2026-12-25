@@ -122,3 +122,15 @@ BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt
 
 # Kernel Modules for Platform Vendor Ramdisk (Normal Android Boot)
+
+# Full Tools & Crypto Flags (Advan X1 Parity)
+TW_INCLUDE_LPTOOLS := true
+OF_ENABLE_LPTOOLS := 1
+TW_INCLUDE_NTFS_3G := true
+FOX_USE_XZ_UTILS := 1
+FOX_USE_TAR_BINARY := 1
+FOX_USE_SED_BINARY := 1
+FOX_USE_GREP_BINARY := 1
+TW_INCLUDE_CRYPTO := true
+TW_INCLUDE_CRYPTO_FBE := true
+TW_INCLUDE_FBE_METADATA_DECRYPT := true
