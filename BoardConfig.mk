@@ -23,7 +23,6 @@ TARGET_NO_BOOTLOADER := true
 # Prebuilts (Kernel & DTB asli Advan Macha)
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/kernel
 TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilt/dtb
-BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt
 
 # Boot & Vendor Boot Header v4 (GKI)
 BOARD_BOOT_HEADER_VERSION := 4
