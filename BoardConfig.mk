@@ -120,3 +120,6 @@ TARGET_SCREEN_HEIGHT := 2400
 # DTB Packing for Vendor Boot v4
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt
+
+# Kernel Modules for Platform Vendor Ramdisk (Normal Android Boot)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(DEVICE_PATH)/recovery/root/lib/modules/*.ko)
