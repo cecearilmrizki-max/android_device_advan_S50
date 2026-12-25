@@ -1,0 +1,5 @@
+ro.product.device=ADVAN_MACHA
+ro.product.model=S50
+ro.product.brand=ADVAN
+ro.product.manufacturer=ADVAN
+sys.usb.mtp.device_type=3
