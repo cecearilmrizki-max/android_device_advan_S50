@@ -9,16 +9,26 @@ PRODUCT_PACKAGES += \
     android.hardware.boot@1.2-service \
     fastbootd
 
-# Dynamic Partitions, Virtual A/B, Crypto & Logging Tools (Advan X1 Full Parity)
+# Dynamic Partitions (lptools full suite - recovery variants)
 PRODUCT_PACKAGES += \
+    lptools \
+    lptools_static \
     lpadd \
+    lpadd.recovery \
     lpdump \
+    lpdump.recovery \
     lpdumpd \
     lpflash \
+    lpflash.recovery \
     lpmake \
-    lptools \
+    lpmake.recovery \
     lpunpack \
+    lpunpack.recovery
+
+# Virtual A/B, Crypto, Logging, Compression & Shell Tools
+PRODUCT_PACKAGES += \
     snapuserd \
+    snapuserd.recovery \
     avbctl \
     keystore2 \
     fscryptpolicyget \
@@ -29,7 +39,8 @@ PRODUCT_PACKAGES += \
     mkfs.ntfs \
     mount.ntfs \
     xz \
-    lzma
+    lzma \
+    busybox
 
 # Platform First Stage Ramdisk (0-ko for 64MB vendor_boot compatibility)
 PRODUCT_COPY_FILES += \

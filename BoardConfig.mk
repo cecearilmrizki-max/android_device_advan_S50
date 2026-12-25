@@ -134,3 +134,11 @@ FOX_USE_GREP_BINARY := 1
 TW_INCLUDE_CRYPTO := true
 TW_INCLUDE_CRYPTO_FBE := true
 TW_INCLUDE_FBE_METADATA_DECRYPT := true
+
+# Force Full Advan X1 Binary Suite (lptools, lpdump, xz, busybox/ash)
+TW_EXCLUDE_LPDUMP := false
+TW_INCLUDE_LPTOOLS := true
+OF_ENABLE_LPTOOLS := 1
+FOX_USE_XZ_UTILS := 1
+FOX_USE_BUSYBOX_BINARY := 1
+TW_USE_TOOLBOX := true
